@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Large raw observational covariance matrices (fetched from official repos)
+data/pantheon_plus_cov.cov
+data/des_y5_cov.npz
+data/pantheon_plus.dat
+data/des_y5_hd.csv
+data/mcmc_chains_*.npz
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*Notes.bib
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+arxiv_bundle/
+arxiv_submission.tar.gz
