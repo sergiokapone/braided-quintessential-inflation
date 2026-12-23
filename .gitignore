@@ -20,4 +20,4 @@ paper/*.fls
 paper/*.fdb_latexmk
 paper/*.synctex.gz
 arxiv_bundle/
-arxiv_submission.tar.gz
+arxiv_submission*.tar.gz
